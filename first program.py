@@ -1,0 +1,16 @@
+num= 5 + 0.8
+num_int = int(num)
+print(num_int)
+num_str = str("8")
+print(num_str)
+print(type(num_str))
+message = str(42)
+print(message)
+print(type(message))
+is_true = bool(1)
+is_flase = bool(0)
+print(is_true)
+print(is_flase)
+teja_a='A'
+ascii_a = ord(teja_a)
+print(ascii_a)
